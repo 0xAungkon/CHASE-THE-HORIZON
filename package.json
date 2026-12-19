@@ -1,0 +1,21 @@
+{
+  "name": "gesture-drive",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/copy-vision-assets.mjs && vite --host 0.0.0.0",
+    "build": "node scripts/copy-vision-assets.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.14",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "vite": "6.3.5",
+    "@vitejs/plugin-react": "4.4.1"
+  }
+}
